@@ -1037,7 +1037,7 @@ void TextInput::AddText(const std::u32string& Contents)
         Delete(GetRangeOr(0));
     }
 
-    std::u32string Pending = std::move(Contents);
+    std::u32string Pending = Contents;
     if (m_OnModifyText)
     {
         Pending = m_OnModifyText(*this, Pending);
